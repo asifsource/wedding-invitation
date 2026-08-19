@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#fbf7ef">
+<title>Thanseer & Fathiima — Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf7ef;--paper:#fffdf8;--gold:#b58b4b;--gold2:#d8bd88;--ink:#46382c;--sage:#687354;--line:#e8dcc6}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#eee7da;color:var(--ink)}
+body{font-family:Montserrat,sans-serif}
+button,input,select,textarea{font:inherit}
+.app{width:100%;height:100dvh;max-width:520px;margin:auto;background:var(--cream);position:relative;overflow:hidden}
+.deck{height:100%;display:flex;transition:transform .68s cubic-bezier(.77,0,.18,1);will-change:transform}
+.page{width:100%;height:100%;flex:0 0 100%;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:30px 22px 88px}
+.page:before{content:"";position:absolute;inset:0;opacity:.22;pointer-events:none;background-image:radial-gradient(#b58b4b .45px,transparent .55px);background-size:15px 15px}
+.page-inner{width:100%;max-width:460px;text-align:center;position:relative;z-index:1;max-height:100%;overflow:auto;scrollbar-width:none}.page-inner::-webkit-scrollbar{display:none}
+.serif{font-family:"Cormorant Garamond",serif}
+.arabic{font:28px serif;color:var(--gold);margin-bottom:15px}
+.kicker{text-transform:uppercase;letter-spacing:3px;font-size:9px;color:#796850}
+.orn{color:var(--gold);font-size:25px;letter-spacing:5px;margin:14px 0}
+h1{font:500 54px/.82 "Cormorant Garamond",serif;margin:12px 0}
+h2{font:500 48px/.9 "Cormorant Garamond",serif;margin:0 0 20px}
+h3{font:500 28px/.95 "Cormorant Garamond",serif;margin:10px 0}
+p{font-size:13px;line-height:1.75;margin:10px auto;max-width:390px}
+.small{font-size:10px;color:#88765d}
+.date{letter-spacing:3px;text-transform:uppercase;font-size:13px;margin-top:20px}
+.time-line{font-size:10px;color:#806f58;margin-top:5px}
+.frame{position:absolute;inset:14px;border:1px solid var(--gold2);border-radius:120px 120px 25px 25px;pointer-events:none}
+.hero-flower{font-size:28px;color:var(--gold)}
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:25px auto 0;max-width:380px}
+.time{background:rgba(255,253,248,.88);border:1px solid var(--line);border-radius:12px;padding:9px 3px}.time b{display:block;font:500 28px "Cormorant Garamond",serif}.time span{font-size:7px;text-transform:uppercase;letter-spacing:1px}
+.photo-wrap{width:min(82vw,350px);aspect-ratio:4/5;margin:10px auto 18px;border:6px solid white;border-radius:150px 150px 25px 25px;box-shadow:0 14px 38px #47341d22;overflow:hidden;background:linear-gradient(135deg,#e8dcc7,#b9a47e);display:flex;align-items:flex-end;justify-content:center}
+.photo-wrap img{width:100%;height:100%;object-fit:contain;object-position:center bottom;display:block}
+.duaa{font:22px/1.6 serif;direction:rtl;color:#795e37;margin:20px auto}
+.quote{font:italic 15px/1.7 "Cormorant Garamond",serif}
+.story-list{display:grid;gap:10px;margin-top:18px}
+.story-item{background:rgba(255,253,248,.8);border:1px solid var(--line);border-radius:16px;padding:13px 15px;text-align:left;display:grid;grid-template-columns:42px 1fr;gap:12px;align-items:center}
+.story-icon{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:18px}
+.story-item h3{margin:0;font-size:23px}.story-item p{margin:2px 0;font-size:10px}
+.card-grid{display:grid;gap:12px}
+.card{background:rgba(255,253,248,.88);border:1px solid var(--line);border-radius:18px;padding:20px 16px;box-shadow:0 8px 24px #5037140b}
+.card .icon{font-size:24px;color:var(--gold)}.card p{font-size:12px}
+.map{width:100%;height:120px;border:0;border-radius:12px;margin:8px 0}
+.btn{display:inline-block;border:0;background:#9a7742;color:white;text-decoration:none;padding:12px 22px;border-radius:30px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer}
+.form{display:grid;gap:9px;margin-top:15px}.form input,.form select,.form textarea{width:100%;border:1px solid var(--line);background:#fffdf8;border-radius:10px;padding:12px;color:var(--ink);outline:none}.form textarea{min-height:75px;resize:none}.form button{width:100%}
+.quran{font:italic 26px/1.2 "Cormorant Garamond",serif}.closing{font-size:12px}
+.nav{position:absolute;left:14px;right:14px;bottom:15px;z-index:50;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.nav button{pointer-events:auto;border:1px solid #d7c29d;background:#fffdf8dd;color:#80653d;border-radius:50%;width:42px;height:42px;font-size:18px;box-shadow:0 5px 16px #50371416}
+.dots{display:flex;gap:5px;align-items:center;justify-content:center}.dot{width:6px;height:6px;border-radius:50%;background:#d8cbb7;transition:.3s}.dot.active{width:18px;border-radius:5px;background:var(--gold)}
+.counter{position:absolute;top:16px;right:18px;z-index:30;font-size:8px;letter-spacing:1px;color:#9a8a73}
+.music{position:absolute;left:15px;right:15px;bottom:66px;z-index:40;background:#4d553b;color:white;border-radius:13px;padding:8px 10px;display:flex;align-items:center;gap:8px;box-shadow:0 8px 25px #0002}
+.music button{border:0;background:#fff;color:#4d553b;width:34px;height:34px;border-radius:50%;font-size:12px}.music .track{font-size:9px;line-height:1.2;flex:1}.music small{display:block;opacity:.7;font-size:8px}
+.opening{position:absolute;inset:0;z-index:100;background:var(--cream);display:flex;align-items:center;justify-content:center;transition:opacity .8s,visibility .8s}.opening.hide{opacity:0;visibility:hidden;pointer-events:none}
+.open-card{width:calc(100% - 28px);height:calc(100% - 28px);border:1px solid var(--gold2);border-radius:150px 150px 28px 28px;display:flex;align-items:center;justify-content:center;text-align:center;padding:35px 24px;position:relative;background:rgba(255,253,248,.7);box-shadow:0 18px 50px #50371412}
+.open-card:after{content:"";position:absolute;inset:12px;border:1px solid var(--line);border-radius:140px 140px 20px 20px}
+.open-content{position:relative;z-index:1}.open-content h2{font-size:52px;margin:14px 0 8px}.names{font:500 30px/1 "Cormorant Garamond",serif;color:#60472b}.and{font:35px "Cormorant Garamond",serif;color:var(--gold);margin:6px}.to{margin-top:25px;font-size:9px;letter-spacing:3px;color:#806f58}.guest{font:italic 25px "Cormorant Garamond",serif;margin:3px 0 24px}
+.hidden-audio{display:none}
+@media(min-width:521px){body:after{content:"This invitation is designed for mobile view. Please open it on a phone or narrow your browser window.";position:fixed;inset:0;background:#f7f0e4;display:grid;place-items:center;text-align:center;padding:40px;font:24px "Cormorant Garamond";z-index:10000;color:#5b4732}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+
+<div class="opening" id="opening">
+  <div class="open-card">
+    <div class="open-content">
+      <div class="arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+      <div class="kicker">You are cordially invited to</div>
+      <h2>The Wedding of</h2>
+      <div class="names">Bazeer Mohammed Thanseer</div>
+      <div class="and">&amp;</div>
+      <div class="names">Mzagi Fathiima Farmina</div>
+      <div class="date">21 August 2026 · 8:00 PM</div>
+      <div class="to">TO THE</div>
+      <div class="guest">Invited Guest</div>
+      <button class="btn" id="openBtn">Open Invitation</button>
+    </div>
+  </div>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="page">
+<div class="frame"></div><div class="counter">01 / 07</div>
+<div class="page-inner">
+<div class="hero-flower">❦ ✦ ❦</div>
+<div class="arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+<div class="kicker">Together with the blessings of Allah</div>
+<h1>The Wedding Of</h1>
+<div class="names" style="font-size:34px">Bazeer Mohammed Thanseer</div><div class="and">&amp;</div><div class="names" style="font-size:34px">Mzagi Fathiima Farmina</div>
+<div class="date">21 August 2026</div><div class="time-line">Friday · 8:00 PM · Qatar Time</div>
+<div class="countdown"><div class="time"><b id="days">00</b><span>Days</span></div><div class="time"><b id="hours">00</b><span>Hours</span></div><div class="time"><b id="minutes">00</b><span>Minutes</span></div><div class="time"><b id="seconds">00</b><span>Seconds</span></div></div>
+</div></section>
+
+<section class="page">
+<div class="counter">02 / 07</div><div class="page-inner">
+<h2>A Special Invitation</h2>
+<div class="photo-wrap"><img src="couple.png" alt="Thanseer and Fathiima"></div>
+<p>With the greatest joy and humble hearts, we invite you to share in our happiness as we begin our journey together, by the grace and mercy of Allah.</p>
+<p>We kindly ask for your Du'aa for a blessed, barakah-filled and lasting marriage.</p>
+<div class="duaa">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</div>
+<div class="quote">“May Allah bless you both, shower His blessings upon you, and unite you in goodness.”</div>
+</div></section>
+
+<section class="page">
+<div class="counter">03 / 07</div><div class="page-inner">
+<h2>Our Story</h2>
+<div class="story-list">
+<div class="story-item"><div class="story-icon">♡</div><div><h3>We Met</h3><p>By the will of Allah, our paths crossed and a beautiful journey began.</p></div></div>
+<div class="story-item"><div class="story-icon">♧</div><div><h3>We Connected</h3><p>Our bond grew with trust, respect and beautiful memories.</p></div></div>
+<div class="story-item"><div class="story-icon">♢</div><div><h3>The Proposal</h3><p>With Allah's guidance and our families' prayers, we said yes.</p></div></div>
+<div class="story-item"><div class="story-icon">☪</div><div><h3>Forever Begins</h3><p>In shaa Allah, we begin our new life together.</p></div></div>
+</div>
+</div></section>
+
+<section class="page">
+<div class="counter">04 / 07</div><div class="page-inner">
+<h2>Wedding Ceremony</h2>
+<div class="card-grid">
+<div class="card"><div class="icon">☪</div><h3>Friday, 21 August 2026</h3><p><b>8:00 PM · Qatar Time</b></p><p>We would be honored by your presence and Du'aa on this blessed occasion.</p></div>
+<div class="card"><div class="icon">✦</div><h3>With the blessings of Allah</h3><p>May this Nikah be filled with love, mercy, tranquillity and barakah.</p></div>
+</div>
+</div></section>
+
+<section class="page">
+<div class="counter">05 / 07</div><div class="page-inner">
+<h2>Venue &amp; Reception</h2>
+<div class="card-grid">
+<div class="card"><div class="icon">⌖</div><h3>Venue</h3><p>25.2741365, 51.5369788</p><iframe class="map" loading="lazy" src="https://www.google.com/maps?q=25.2741365,51.5369788&z=17&hl=en&output=embed"></iframe><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps?q=25.2741365,51.5369788&z=17&hl=en">Open Google Maps</a></div>
+<div class="card"><div class="icon">♨</div><h3>Reception</h3><p><b>After the Ceremony</b></p><p>Dinner will be served with love, Du'as and warm wishes.</p></div>
+</div>
+</div></section>
+
+<section class="page">
+<div class="counter">06 / 07</div><div class="page-inner">
+<h2>Kindly RSVP</h2>
+<p>We would be honored by your presence.<br>Please confirm your attendance.</p>
+<form class="form" id="rsvp">
+<input id="rname" required placeholder="Your Name">
+<select id="rattendance" required><option value="">Will you attend?</option><option>Joyfully attending</option><option>Unable to attend</option><option>Not sure yet</option></select>
+<textarea id="rmessage" placeholder="A message or Du'aa for the couple"></textarea>
+<button class="btn" type="submit">Send RSVP</button>
+</form>
+<p id="rsvpMsg" class="small"></p>
+</div></section>
+
+<section class="page">
+<div class="counter">07 / 07</div><div class="page-inner">
+<div class="hero-flower">❦</div>
+<div class="quran">“And We created you in pairs.”</div>
+<p class="small">— Qur'an 78:8 —</p>
+<h2 style="margin-top:35px">Thanseer &amp; Fathiima</h2>
+<p class="closing">May Allah place love, mercy, barakah and tranquillity in your marriage, and bless your journey together.</p>
+<div class="duaa">آمِين يَا رَبَّ الْعَالَمِينَ</div>
+<div class="hero-flower">♥</div>
+<p class="small">Swipe back to revisit the invitation</p>
+</div></section>
+
+</div>
+
+<div class="music">
+<button id="musicBtn">▶</button>
+<div class="track"><b>Wedding Nasheed</b><small id="musicStatus">Tap Open Invitation to begin</small></div>
+<audio id="audio" loop preload="auto" playsinline src="wedding-nasheed.m4a"></audio>
+</div>
+
+<div class="nav">
+<button id="prev" aria-label="Previous page">‹</button>
+<div class="dots" id="dots"></div>
+<button id="next" aria-label="Next page">›</button>
+</div>
+</div>
+
+<script>
+const deck=document.getElementById('deck');
+const pages=[...document.querySelectorAll('.page')];
+const dots=document.getElementById('dots');
+let current=0,startX=0,startY=0,dragging=false;
+pages.forEach((_,i)=>{const d=document.createElement('span');d.className='dot'+(i===0?' active':'');dots.appendChild(d)});
+const dotEls=[...document.querySelectorAll('.dot')];
+
+function goTo(i){
+ current=Math.max(0,Math.min(pages.length-1,i));
+ deck.style.transform=`translate3d(${-current*100}%,0,0)`;
+ dotEls.forEach((d,j)=>d.classList.toggle('active',j===current));
+}
+document.getElementById('next').onclick=()=>goTo(current+1);
+document.getElementById('prev').onclick=()=>goTo(current-1);
+
+deck.addEventListener('touchstart',e=>{startX=e.touches[0].clientX;startY=e.touches[0].clientY;dragging=true},{passive:true});
+deck.addEventListener('touchend',e=>{
+ if(!dragging)return; dragging=false;
+ const dx=e.changedTouches[0].clientX-startX,dy=e.changedTouches[0].clientY-startY;
+ if(Math.abs(dx)>55 && Math.abs(dx)>Math.abs(dy)*1.15){if(dx<0)goTo(current+1);else goTo(current-1)}
+},{passive:true});
+
+let wheelLock=false;
+deck.addEventListener('wheel',e=>{
+ if(wheelLock)return;
+ if(Math.abs(e.deltaX)>20||Math.abs(e.deltaY)>25){wheelLock=true;e.deltaX>0||e.deltaY>0?goTo(current+1):goTo(current-1);setTimeout(()=>wheelLock=false,700)}
+},{passive:true});
+
+const target=new Date("2026-08-21T20:00:00+03:00").getTime();
+function tick(){let d=Math.max(0,target-Date.now());document.getElementById('days').textContent=String(Math.floor(d/86400000)).padStart(2,'0');document.getElementById('hours').textContent=String(Math.floor(d/3600000)%24).padStart(2,'0');document.getElementById('minutes').textContent=String(Math.floor(d/60000)%60).padStart(2,'0');document.getElementById('seconds').textContent=String(Math.floor(d/1000)%60).padStart(2,'0')}tick();setInterval(tick,1000);
+
+const opening=document.getElementById('opening'),openBtn=document.getElementById('openBtn'),audio=document.getElementById('audio'),musicBtn=document.getElementById('musicBtn'),musicStatus=document.getElementById('musicStatus');
+openBtn.onclick=async()=>{
+ opening.classList.add('hide');
+ try{await audio.play();musicBtn.textContent='❚❚';musicStatus.textContent='Playing Wedding Nasheed'}catch(e){musicStatus.textContent='Music ready — tap play if needed'}
+};
+musicBtn.onclick=async()=>{
+ if(audio.paused){try{await audio.play();musicBtn.textContent='❚❚';musicStatus.textContent='Playing Wedding Nasheed'}catch(e){}}
+ else{audio.pause();musicBtn.textContent='▶';musicStatus.textContent='Music paused'}
+};
+
+document.getElementById('rsvp').onsubmit=e=>{
+ e.preventDefault();
+ const name=document.getElementById('rname').value,att=document.getElementById('rattendance').value;
+ document.getElementById('rsvpMsg').textContent=`Thank you, ${name}. Your RSVP is marked “${att}”.`;
+};
+</script>
+</body>
+</html>
