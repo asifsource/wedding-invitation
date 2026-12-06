@@ -1,4 +1,4 @@
-# Bazeer & Fathiima — Mobile Swipe Wedding Invitation
+# Haris & Nashtra — Mobile Swipe Wedding Invitation
 
 Mobile-first invitation with one full-screen section per page.
 Swipe left/right to move between pages. Navigation arrows and dots are also available.
